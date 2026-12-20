@@ -1,20 +1,30 @@
-# Hi, I'm Zafarullah Shah
+# Hi, I'm Zafarullah Shah 👋
 
-🎓 6th Semester IT @ Shaheed Benazir Bhutto University, Shaheed Benazirabad
-🤖 AI/ML developer — recommendation systems, NLP & classification
-🛠️ Python • FastAPI • scikit-learn • pandas • HTML/CSS/JS
-📌 Building: SupervisorMatch (FYP supervisor recommender), CineMatch AI (MovieLens recommender), SpamShield, NoteWise, Polyglot
-🌱 Currently: ML exhibition projects & full-stack web apps
+**Final-year BS Information Technology student** at Shaheed Benazir Bhutto University (three years complete, final year from January 2027) — I build and ship AI and web applications.
 
-## Projects
+🔭 Currently building **Noor AI Agent** — a live AI assistant with agent tools, web research, browsing, voice and memory
+🌱 Focused on **LLM/GenAI applications, AI agents, NLP and recommendation systems**
+💼 Open to **remote AI/ML internships**
+🔗 LinkedIn: https://www.linkedin.com/in/zafarullah-shah-759790457/
 
-- **SupervisorMatch** — Intelligent FYP supervisor recommendation system with matching, approval workflow, and a grounded AI assistant — [Live Demo](https://supervisormatch-zafarullah128ai.vercel.app/)
-- **CineMatch AI** — Movie recommendation system built on the real MovieLens dataset (9,742 movies, 100,836 ratings) — [Live Demo](https://cinematch-ai-zafarullah128ai.vercel.app/)
-- **SpamShield** — SMS spam detection — [Live Demo](https://spamshield-zafarullah128ai.vercel.app/)
-- **NoteWise** — Lecture summarizer & quiz generator — [Live Demo](https://notewise-zafarullah128ai.vercel.app/)
-- **Polyglot** — Programming language identifier — [Live Demo](https://polyglot-zafarullah128ai.vercel.app/)
-- **AquaLink Filtration** — Water-delivery marketplace website — [Live Demo](https://stunning-babka-5d5f64.netlify.app/)
+## 🚀 Live Projects
 
-## Skills
+| Project | What it does | Live |
+|---|---|---|
+| **Noor AI Agent** | AI assistant with agent tools, research, browsing, voice & memory (Python, FastAPI, Gemini) | [Open](https://noor-ai-theta.vercel.app) |
+| **SupervisorMatch** | ML supervisor recommendation system — TF-IDF + cosine similarity, Hit@5 0.8, MRR 0.57 | [Open](https://supervisormatch-zafarullah128ai.vercel.app/) |
+| **SpamShield** | AI spam detection web app (Python, FastAPI) | [Open](https://spamshield-zafarullah128ai.vercel.app/) |
+| **CineMatch AI** | Movie recommendation system (Python, FastAPI) | [Open](https://cinematch-ai-zafarullah128ai.vercel.app/) |
+| **NoteWise** | AI-powered notes assistant (Python, FastAPI) | [Open](https://notewise-zafarullah128ai.vercel.app/) |
+| **Polyglot** | AI language tool (Python, FastAPI) | [Open](https://polyglot-zafarullah128ai.vercel.app/) |
 
-Python, FastAPI, scikit-learn, pandas, HTML, CSS, JavaScript, machine learning, NLP, recommendation systems, full-stack web development
+## 🛠️ Skills
+
+**AI/ML:** Machine Learning • NLP • Generative AI • LLM Agents • Prompt Engineering • Recommender Systems • Scikit-learn • Pandas • NumPy
+**Web:** Python • FastAPI • REST APIs • HTML • CSS • JavaScript • SQL
+**Tools:** Git • GitHub • Vercel • SQLite
+
+## 📫 Reach me
+
+- LinkedIn: https://www.linkedin.com/in/zafarullah-shah-759790457/
+- Email: shahzfaar@gmail.com
