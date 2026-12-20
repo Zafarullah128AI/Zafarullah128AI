@@ -11,6 +11,7 @@
 
 | Project | What it does | Live |
 |---|---|---|
+| **HireReady AI** | 5-module internship platform — CV analyzer, job matching, tracker, AI interview practice, roadmap (FastAPI + Gemini) | [Open](https://hireready-ai-virid.vercel.app) |
 | **Noor AI Agent** | AI assistant with agent tools, research, browsing, voice & memory (Python, FastAPI, Gemini) | [Open](https://noor-ai-theta.vercel.app) |
 | **SupervisorMatch** | ML supervisor recommendation system — TF-IDF + cosine similarity, Hit@5 0.8, MRR 0.57 | [Open](https://supervisormatch-zafarullah128ai.vercel.app/) |
 | **SpamShield** | AI spam detection web app (Python, FastAPI) | [Open](https://spamshield-zafarullah128ai.vercel.app/) |
@@ -28,3 +29,4 @@
 
 - LinkedIn: https://www.linkedin.com/in/zafarullah-shah-759790457/
 - Email: shahzfaar@gmail.com
+
